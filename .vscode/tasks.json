@@ -1,0 +1,192 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Basic Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/basic/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Basic Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/basic/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Many Brokers Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-many-brokers/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Many Brokers Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-many-brokers/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run SSL/SASL Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-ssl/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run SSL/SASL Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-ssl/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Retry Policy Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-retry/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Retry Policy Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-retry/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Compression Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-compression/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Compression Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/with-compression/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Consumer Group Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/consumer-group/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Consumer Group Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/consumer-group/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Environment Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/environment-based/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Environment Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/environment-based/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Stream Processing Producer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/stream-processing/producer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Stream Processor",
+      "type": "shell",
+      "command": "npx ts-node src/examples/stream-processing/stream-processor.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Stream Processing Consumer",
+      "type": "shell",
+      "command": "npx ts-node src/examples/stream-processing/consumer.ts",
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}
